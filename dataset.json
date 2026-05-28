@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Parse an AWS CloudFormation template and extract all resource logical IDs",
+    "format": "python"
+  },
+  {
+    "task": "Validate that an AWS S3 bucket name follows naming conventions (lowercase, 3-63 characters, no consecutive hyphens)",
+    "format": "regex"
+  },
+  {
+    "task": "Create a JSON policy document that grants read-only access to a specific AWS S3 bucket",
+    "format": "json"
+  }
+]
